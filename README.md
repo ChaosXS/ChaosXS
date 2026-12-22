@@ -22,7 +22,24 @@
 
 </div>
 
-## ✨ Projetos
+## 🚀 Projetos publicados
+
+| Projeto | Tecnologias | O que desenvolvi |
+|---|---|---|
+| [Bookstore API](https://github.com/ChaosXS/bookstore_clone) | Python · Django · REST | API de livraria com livros, categorias, produtos e pedidos |
+| [Rede social](https://github.com/ChaosXS/twitter) | Python · Django | Microblogging com feed, perfis e autenticação |
+| [Agenda de Contatos](https://github.com/ChaosXS/projeto-32) | React · Redux | Cadastro e gerenciamento de contatos |
+| [TechStore](https://github.com/ChaosXS/landingpage) | HTML · CSS · Bootstrap | Landing page de tecnologia |
+| [E-Bags](https://github.com/ChaosXS/lojaVirtual) | HTML · CSS · JavaScript | Catálogo de bolsas e mochilas |
+| [Calculadora Vue](https://github.com/ChaosXS/calculadora) | Vue · JavaScript | Calculadora reativa |
+
+<div align="center">
+
+[![Explorar todos os projetos](https://img.shields.io/badge/Explorar_todos_os_projetos-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChaosXS/ChaosXS/blob/main/PROJETOS.md)
+
+</div>
+
+## ✨ Outros projetos recentes
 
 | Projeto | Descrição |
 |---------|-----------|
