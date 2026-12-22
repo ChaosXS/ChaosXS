@@ -75,6 +75,6 @@
 - Repositórios de versões diferentes foram mantidos separados: `bookstore` e `bookstore_clone`, `carrosel` e `carrosell`, `exercicio_css` e `exercicio_CSS1`.
 - Os repositórios vazios foram preservados. Não houve exclusão nem alteração de visibilidade.
 - Alguns exercícios possuem README original da base do curso; o índice não implica que todos estejam concluídos.
-- Todos os repositórios não vazios de projetos e estudos têm documentação contextualizada. Os exercícios de lista de tarefas e agenda JavaScript passaram em testes de lógica com DOM simulado; os manifestos e a sintaxe do Gulp foram verificados. As demais execuções ainda precisam de validação em navegador/ambiente local.
+- Todos os 41 repositórios públicos não vazios de projetos e estudos têm documentação contextualizada e foram avaliados em 22/12/2026. A revisão incluiu análise de código, builds, testes com Node e Chromium e verificações Django com SQLite descartável, conforme o tipo de projeto. Integrações externas foram simuladas quando necessário. Os resultados variam por repositório: há projetos funcionais no recorte testado, exercícios incompletos e ajustes pendentes. A execução completa do Cypress ficou bloqueada pelo download do binário. Essa revisão não certifica os projetos para produção.
 
 [Voltar ao perfil](https://github.com/ChaosXS)
