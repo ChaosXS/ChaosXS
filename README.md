@@ -1,59 +1,112 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=180&section=header&text=Laisa%20Santos&fontSize=45&fontColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:302047,100:8B5CF6&amp;height=190&amp;section=header&amp;text=Laisa%20Santos&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Laisa Santos"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=480&lines=Front-end+Developer;Full+Stack+Python;Information+Systems+Student;Creating+magic+through+code"/>
+<h1>Prazer, eu sou a Laisa! ✦</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=3000&amp;pause=900&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=470&amp;lines=Front-end+%7C+Full+Stack+Python;Information+Systems+Student;Design+%2B+Code" alt="Front-end • Full Stack Python • Sistemas de Informação"/>
+
+[![Portfólio de projetos](https://img.shields.io/badge/Meus_projetos-7C3AED?style=for-the-badge&logo=github&logoColor=white)](./PROJETOS.md)
 
 </div>
 
-## 🌙 Sobre mim
+Sou estudante de Sistemas de Informação na FACCAT, com formação em Front-end e Full Stack Python pela EBAC. Gosto de transformar ideias em experiências digitais, combinando programação, design e criatividade. Fora do código, sou apaixonada por livros e jogos.
 
-- 🎓 Sistemas de Informação — FACCAT
-- 💻 Formação em Front-end e Full Stack Python — EBAC
-- 📚 Apaixonada por livros, jogos e tecnologia
-- 🎨 Interesse em design e desenvolvimento web
-- 🚀 Em constante aprendizado
-
-## 💻 Tecnologias
+## 💻 Tecnologias e ferramentas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,react,redux,bootstrap,git,github,vscode&perline=5"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,vue,bootstrap,python,django,git,github,vscode,vite,postgres&amp;perline=5" alt="HTML, CSS, JavaScript, TypeScript, React, Redux, Vue, Bootstrap, Python, Django, Git, GitHub, VS Code, Vite e PostgreSQL"/>
 
 </div>
 
-## 🚀 Projetos publicados
+## ✨ Projetos em destaque
 
-| Projeto | Tecnologias | O que desenvolvi |
-|---|---|---|
-| [Bookstore API](https://github.com/ChaosXS/bookstore_clone) | Python · Django · REST | API de livraria com livros, categorias, produtos e pedidos |
-| [Rede social](https://github.com/ChaosXS/twitter) | Python · Django | Microblogging com feed, perfis e autenticação |
-| [Agenda de Contatos](https://github.com/ChaosXS/projeto-32) | React · Redux | Cadastro e gerenciamento de contatos |
-| [TechStore](https://github.com/ChaosXS/landingpage) | HTML · CSS · Bootstrap | Landing page de tecnologia |
-| [E-Bags](https://github.com/ChaosXS/lojaVirtual) | HTML · CSS · JavaScript | Catálogo de bolsas e mochilas |
-| [Calculadora Vue](https://github.com/ChaosXS/calculadora) | Vue · JavaScript | Calculadora reativa |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### 📖 [Bookstore API](https://github.com/ChaosXS/bookstore_clone)
+API REST de uma livraria com livros, categorias, produtos e pedidos.
 
-[![Explorar todos os projetos](https://img.shields.io/badge/Explorar_todos_os_projetos-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChaosXS/ChaosXS/blob/main/PROJETOS.md)
+`Python` · `Django` · `REST` · `PostgreSQL`
 
-</div>
+[Ver código e documentação](https://github.com/ChaosXS/bookstore_clone)
 
-## ✨ Outros projetos recentes
+</td>
+<td width="50%" valign="top">
 
-| Projeto | Descrição |
-|---------|-----------|
-| Lunaria | Calculadora interativa |
-| Nimbo | Jogo desenvolvido para web |
-| Órbita | Interface de perfil |
-| LaFolia | Catálogo digital de produtos |
+### 💬 [Rede social](https://github.com/ChaosXS/twitter)
+Microblogging com perfis, feed, autenticação, publicações e comentários.
 
----
+`Python` · `Django` · `HTML`
+
+[Ver código e documentação](https://github.com/ChaosXS/twitter)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 📇 [Agenda de contatos](https://github.com/ChaosXS/projeto-32)
+Gerenciamento de contatos com estado compartilhado e componentes.
+
+`React` · `Redux Toolkit` · `Vite`
+
+[Ver código e documentação](https://github.com/ChaosXS/projeto-32)
+
+</td>
+<td valign="top">
+
+### 🖥️ [TechStore](https://github.com/ChaosXS/landingpage)
+Interface de loja de computadores com catálogo e formulário de contato.
+
+`HTML` · `CSS` · `Bootstrap` · `JS`
+
+[Código](https://github.com/ChaosXS/landingpage) · [Demonstração cadastrada](https://landingpage-neon-ten.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 👜 [E-Bags](https://github.com/ChaosXS/lojaVirtual)
+Catálogo digital com identidade visual própria e vitrine de produtos.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Código](https://github.com/ChaosXS/lojaVirtual) · [Demonstração cadastrada](https://loja-virtual-puce.vercel.app)
+
+</td>
+<td valign="top">
+
+### 🌲 [O Lorax](https://github.com/ChaosXS/Lorax-site)
+Página temática com animações, partículas em canvas e navegação interativa.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Código](https://github.com/ChaosXS/Lorax-site) · [Demonstração cadastrada](https://lorax-site.vercel.app)
+
+</td>
+</tr>
+</table>
+
+## 🌙 Em desenvolvimento
+
+Lunaria (calculadora interativa), Nimbo (jogo web), Órbita (interface de perfil) e LaFolia (catálogo digital).
+
+## 📚 Minha jornada
+
+- **FACCAT:** Sistemas de Informação.
+- **EBAC:** Front-end e Full Stack Python.
+- **Portfólio e estudos:** [índice completo dos repositórios](./PROJETOS.md).
+
+Também tenho exercícios de TypeScript, Cypress, React, automação com Gulp e Grunt e APIs web documentados no índice.
 
 <div align="center">
 
 <i>Creating a little magic through code.</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:302047,100:8B5CF6&amp;height=100&amp;section=footer" alt=""/>
 
 </div>
