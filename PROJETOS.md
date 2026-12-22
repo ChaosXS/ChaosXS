@@ -35,7 +35,7 @@
 | [carrosell](https://github.com/ChaosXS/carrosell) | Versão alternativa do exercício de carrossel | [Abrir](https://carrosell.vercel.app) |
 | [bootstrap](https://github.com/ChaosXS/bootstrap) | Formulário de cadastro com Bootstrap | — |
 | [sass](https://github.com/ChaosXS/sass) | Estrutura de exercício com Sass e CSS | — |
-| [exercicio-gulp](https://github.com/ChaosXS/exercicio-gulp) | Automação com Gulp e Sass; configuração precisa de revisão | — |
+| [exercicio-gulp](https://github.com/ChaosXS/exercicio-gulp) | Automação com Gulp e Sass; configuração de build reparada | — |
 | [exercicio_less](https://github.com/ChaosXS/exercicio_less) | Estrutura de exercício com LESS | — |
 | [exercicio_grunt](https://github.com/ChaosXS/exercicio_grunt) | Automação com LESS e minificação JS | — |
 | [css](https://github.com/ChaosXS/css) | Exercício de boas práticas de CSS | — |
@@ -57,7 +57,7 @@
 | --- | --- | --- |
 | [modulo1](https://github.com/ChaosXS/modulo1) | Estrutura de projeto Django | — |
 | [-modelo-final](https://github.com/ChaosXS/-modelo-final) | Projeto Django com aplicativo | — |
-| [modelo](https://github.com/ChaosXS/modelo) | Diretórios de projetos e exercícios variados | — |
+| [modelo](https://github.com/ChaosXS/modelo) | Diretórios de projetos e exercícios variados; configuração Gulp reparada | — |
 | [meu-aniver](https://github.com/ChaosXS/meu-aniver) | Projeto web pessoal | — |
 
 ## Repositórios vazios — preservados
@@ -75,6 +75,6 @@
 - Repositórios de versões diferentes foram mantidos separados: `bookstore` e `bookstore_clone`, `carrosel` e `carrosell`, `exercicio_css` e `exercicio_CSS1`.
 - Os repositórios vazios foram preservados. Não houve exclusão nem alteração de visibilidade.
 - Alguns exercícios possuem README original da base do curso; o índice não implica que todos estejam concluídos.
-- Os principais READMEs incluem instruções e tecnologias, mas a execução não foi testada nesta revisão.
+- Todos os repositórios não vazios de projetos e estudos têm documentação contextualizada. Os exercícios de lista de tarefas e agenda JavaScript passaram em testes de lógica com DOM simulado; os manifestos e a sintaxe do Gulp foram verificados. As demais execuções ainda precisam de validação em navegador/ambiente local.
 
 [Voltar ao perfil](https://github.com/ChaosXS)
